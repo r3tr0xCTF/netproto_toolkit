@@ -1,0 +1,7 @@
+# netproto_toolkit — dependencies
+#
+# All core functionality uses the Python standard library (3.9+).
+# No third-party packages are required to run the toolkit.
+#
+# Optional — install for enhanced ROP gadget coverage in ROPGadgetScanner:
+# capstone>=5.0
